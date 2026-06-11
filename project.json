@@ -1,0 +1,25 @@
+{
+  "overview": "A mobile-first fintech rewards app where users earn daily rewards by purchasing membership plans, track wallet balance, and manage referrals — all with a dark-mode professional UI.",
+  "features": [
+    "Phone-based login and signup",
+    "5 membership plans with daily rewards (Plan A to Plan E)",
+    "Plan purchase flow with QR code and UTR number verification",
+    "Wallet balance tracking with transaction history",
+    "Referral code sharing and bonus tracking",
+    "Withdrawal request with UPI support",
+    "Profile with photo upload and editable name/email",
+    "Notifications for all account activity",
+    "Dark mode by default with light mode toggle",
+    "Mobile-first bottom navigation"
+  ],
+  "category": "fintech-app",
+  "tags": [
+    "fintech",
+    "rewards",
+    "wallet",
+    "referral",
+    "mobile",
+    "dark-mode"
+  ],
+  "last_updated": "2026-06-11T09:10:13.553Z"
+}
